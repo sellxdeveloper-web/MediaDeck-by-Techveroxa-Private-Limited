@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediaDeck – App Support</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --primary: #141e28;
+      --accent: #2563eb;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 2.5rem 1.25rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+    }
+
+    header p {
+      color: #cbd5e1;
+      font-size: 1rem;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    main {
+      max-width: 720px;
+      margin: -1.5rem auto 3rem;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      color: var(--primary);
+      margin-bottom: 0.75rem;
+    }
+
+    .card p {
+      font-size: 0.96rem;
+      color: var(--text);
+      margin-bottom: 0.75rem;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 0.75rem 1.25rem;
+      border-radius: 8px;
+      transition: background-color 0.2s ease;
+    }
+
+    .contact-btn:hover {
+      background-color: #1f2e3d;
+    }
+
+    .email-note {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 0.65rem;
+    }
+
+    details {
+      border-top: 1px solid var(--border);
+      padding: 0.85rem 0;
+    }
+
+    details:first-of-type {
+      border-top: none;
+      padding-top: 0.25rem;
+    }
+
+    details:last-of-type {
+      padding-bottom: 0;
+    }
+
+    summary {
+      font-weight: 600;
+      font-size: 0.96rem;
+      cursor: pointer;
+      color: var(--primary);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.2rem;
+      color: var(--muted);
+      margin-left: 0.5rem;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 0.55rem;
+      color: #4b5563;
+      font-size: 0.92rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.92rem;
+    }
+
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 0 1rem 2.5rem;
+    }
+
+    @media (max-width: 480px) {
+      header {
+        padding: 2rem 1rem;
+      }
+
+      header h1 {
+        font-size: 1.55rem;
+      }
+
+      .card {
+        padding: 1.25rem;
+      }
+
+      .contact-btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MediaDeck Support</h1>
+    <p>Help, troubleshooting, and contact information for the MediaDeck iOS app.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Contact Us</h2>
+      <p>
+        Need help with MediaDeck, found a bug, or want to request a feature? Reach out to our team directly and we will get back to you as soon as possible.
+      </p>
+      <a class="contact-btn" href="mailto:ravilour@techveroxa.com?subject=MediaDeck%20iOS%20Support">
+        Email Support
+      </a>
+      <p class="email-note">
+        Direct email: <strong>ravilour@techveroxa.com</strong><br />
+        Developer: Techveroxa Private Limited<br />
+        Typical response time: 1–2 business days
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <details>
+        <summary>Media playback is not starting or is buffering</summary>
+        <p>
+          Please check that you have a stable internet connection and that MediaDeck is updated to the latest version from the App Store. If the issue persists, try force-closing the app and reopening it.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I report a bug or crash?</summary>
+        <p>
+          Send an email to <strong>ravilour@techveroxa.com</strong> with your iPhone/iPad model, iOS version, and a brief description (or screenshot) of what happened right before the issue occurred.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I request a new feature?</summary>
+        <p>
+          Yes! We regularly review user feedback when planning updates. Email your idea with the subject line <em>"MediaDeck Feature Request"</em>.
+        </p>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Resources</h2>
+      <div class="links">
+        <!-- Update href if you host your privacy policy on the same repo (e.g., privacy.html) -->
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:ravilour@techveroxa.com?subject=MediaDeck%20Feedback">Send Feedback</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2027 Techveroxa Private Limited. All rights reserved.
+  </footer>
+
+</body>
+</html>
